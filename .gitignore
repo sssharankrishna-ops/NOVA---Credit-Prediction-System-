@@ -1,0 +1,17 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+*.py[cod]
+*.log
+mlruns/
+artifacts/
+notebooks/.ipynb_checkpoints/
+data/*.csv
+accepted_2007_to_2018q4.csv/
+rejected_2007_to_2018q4.csv/
+*.csv.gz
+*.db
+models/*.pt
+*.pkl
+*.joblib

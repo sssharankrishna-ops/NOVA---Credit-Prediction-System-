@@ -1,0 +1,13 @@
+.git
+.venv
+__pycache__
+*.py[cod]
+.pytest_cache
+.env
+data
+accepted_2007_to_2018q4.csv
+rejected_2007_to_2018q4.csv
+*.csv.gz
+notebooks
+tests
+mlruns

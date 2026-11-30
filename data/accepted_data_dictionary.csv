@@ -1,0 +1,152 @@
+column,dtype_observed,missing_count,missing_percent,role
+id,int64,0,0.0,Identifier or free text
+member_id,float64,2260701,100.0,Identifier or free text
+loan_amnt,float64,33,0.0015,Candidate predictive feature
+funded_amnt,float64,33,0.0015,Candidate predictive feature
+funded_amnt_inv,float64,33,0.0015,Candidate predictive feature
+term,str,33,0.0015,Candidate predictive feature
+int_rate,float64,33,0.0015,Candidate predictive feature
+installment,float64,33,0.0015,Candidate predictive feature
+grade,str,33,0.0015,Candidate predictive feature
+sub_grade,str,33,0.0015,Candidate predictive feature
+emp_title,str,167002,7.3872,Identifier or free text
+emp_length,str,146940,6.4998,Candidate predictive feature
+home_ownership,str,33,0.0015,Candidate predictive feature
+annual_inc,float64,37,0.0016,Candidate predictive feature
+verification_status,str,33,0.0015,Candidate predictive feature
+issue_d,str,33,0.0015,Time
+loan_status,str,33,0.0015,Outcome / target source
+pymnt_plan,str,33,0.0015,Candidate predictive feature
+url,str,33,0.0015,Identifier or free text
+desc,str,2134636,94.4236,Identifier or free text
+purpose,str,33,0.0015,Candidate predictive feature
+title,str,23359,1.0333,Identifier or free text
+zip_code,str,34,0.0015,Candidate predictive feature
+addr_state,str,33,0.0015,Candidate predictive feature
+dti,float64,1744,0.0771,Candidate predictive feature
+delinq_2yrs,float64,62,0.0027,Candidate predictive feature
+earliest_cr_line,str,62,0.0027,Time
+fico_range_low,float64,33,0.0015,Candidate predictive feature
+fico_range_high,float64,33,0.0015,Candidate predictive feature
+inq_last_6mths,float64,63,0.0028,Candidate predictive feature
+mths_since_last_delinq,float64,1158535,51.2467,Candidate predictive feature
+mths_since_last_record,float64,1901545,84.1131,Candidate predictive feature
+open_acc,float64,62,0.0027,Candidate predictive feature
+pub_rec,float64,62,0.0027,Candidate predictive feature
+revol_bal,float64,33,0.0015,Candidate predictive feature
+revol_util,float64,1835,0.0812,Candidate predictive feature
+total_acc,float64,62,0.0027,Candidate predictive feature
+initial_list_status,str,33,0.0015,Candidate predictive feature
+out_prncp,float64,33,0.0015,Potential post-origination / leakage
+out_prncp_inv,float64,33,0.0015,Potential post-origination / leakage
+total_pymnt,float64,33,0.0015,Candidate predictive feature
+total_pymnt_inv,float64,33,0.0015,Candidate predictive feature
+total_rec_prncp,float64,33,0.0015,Candidate predictive feature
+total_rec_int,float64,33,0.0015,Candidate predictive feature
+total_rec_late_fee,float64,33,0.0015,Candidate predictive feature
+recoveries,float64,33,0.0015,Potential post-origination / leakage
+collection_recovery_fee,float64,33,0.0015,Potential post-origination / leakage
+last_pymnt_d,str,2460,0.1088,Potential post-origination / leakage
+last_pymnt_amnt,float64,33,0.0015,Potential post-origination / leakage
+next_pymnt_d,str,1345343,59.51,Potential post-origination / leakage
+last_credit_pull_d,str,105,0.0046,Candidate predictive feature
+last_fico_range_high,float64,33,0.0015,Candidate predictive feature
+last_fico_range_low,float64,33,0.0015,Candidate predictive feature
+collections_12_mths_ex_med,float64,178,0.0079,Potential post-origination / leakage
+mths_since_last_major_derog,float64,1679926,74.31,Candidate predictive feature
+policy_code,float64,33,0.0015,Candidate predictive feature
+application_type,str,33,0.0015,Candidate predictive feature
+annual_inc_joint,float64,2139991,94.6605,Candidate predictive feature
+dti_joint,float64,2139995,94.6607,Candidate predictive feature
+verification_status_joint,str,2144971,94.8808,Candidate predictive feature
+acc_now_delinq,float64,62,0.0027,Candidate predictive feature
+tot_coll_amt,float64,70309,3.1101,Candidate predictive feature
+tot_cur_bal,float64,70309,3.1101,Candidate predictive feature
+open_acc_6m,float64,866163,38.3139,Candidate predictive feature
+open_act_il,float64,866162,38.3139,Candidate predictive feature
+open_il_12m,float64,866162,38.3139,Candidate predictive feature
+open_il_24m,float64,866162,38.3139,Candidate predictive feature
+mths_since_rcnt_il,float64,909957,40.2511,Candidate predictive feature
+total_bal_il,float64,866162,38.3139,Candidate predictive feature
+il_util,float64,1068883,47.281,Candidate predictive feature
+open_rv_12m,float64,866162,38.3139,Candidate predictive feature
+open_rv_24m,float64,866162,38.3139,Candidate predictive feature
+max_bal_bc,float64,866162,38.3139,Candidate predictive feature
+all_util,float64,866381,38.3236,Candidate predictive feature
+total_rev_hi_lim,float64,70309,3.1101,Candidate predictive feature
+inq_fi,float64,866162,38.3139,Candidate predictive feature
+total_cu_tl,float64,866163,38.3139,Candidate predictive feature
+inq_last_12m,float64,866163,38.3139,Candidate predictive feature
+acc_open_past_24mths,float64,50063,2.2145,Candidate predictive feature
+avg_cur_bal,float64,70379,3.1131,Candidate predictive feature
+bc_open_to_buy,float64,74968,3.3161,Candidate predictive feature
+bc_util,float64,76104,3.3664,Candidate predictive feature
+chargeoff_within_12_mths,float64,178,0.0079,Candidate predictive feature
+delinq_amnt,float64,62,0.0027,Candidate predictive feature
+mo_sin_old_il_acct,float64,139104,6.1531,Candidate predictive feature
+mo_sin_old_rev_tl_op,float64,70310,3.1101,Candidate predictive feature
+mo_sin_rcnt_rev_tl_op,float64,70310,3.1101,Candidate predictive feature
+mo_sin_rcnt_tl,float64,70309,3.1101,Candidate predictive feature
+mort_acc,float64,50063,2.2145,Candidate predictive feature
+mths_since_recent_bc,float64,73445,3.2488,Candidate predictive feature
+mths_since_recent_bc_dlq,float64,1741000,77.0115,Candidate predictive feature
+mths_since_recent_inq,float64,295468,13.0698,Candidate predictive feature
+mths_since_recent_revol_delinq,float64,1520342,67.2509,Candidate predictive feature
+num_accts_ever_120_pd,float64,70309,3.1101,Candidate predictive feature
+num_actv_bc_tl,float64,70309,3.1101,Candidate predictive feature
+num_actv_rev_tl,float64,70309,3.1101,Candidate predictive feature
+num_bc_sats,float64,58623,2.5931,Candidate predictive feature
+num_bc_tl,float64,70309,3.1101,Candidate predictive feature
+num_il_tl,float64,70309,3.1101,Candidate predictive feature
+num_op_rev_tl,float64,70309,3.1101,Candidate predictive feature
+num_rev_accts,float64,70310,3.1101,Candidate predictive feature
+num_rev_tl_bal_gt_0,float64,70309,3.1101,Candidate predictive feature
+num_sats,float64,58623,2.5931,Candidate predictive feature
+num_tl_120dpd_2m,float64,153690,6.7983,Candidate predictive feature
+num_tl_30dpd,float64,70309,3.1101,Candidate predictive feature
+num_tl_90g_dpd_24m,float64,70309,3.1101,Candidate predictive feature
+num_tl_op_past_12m,float64,70309,3.1101,Candidate predictive feature
+pct_tl_nvr_dlq,float64,70464,3.1169,Candidate predictive feature
+percent_bc_gt_75,float64,75412,3.3358,Candidate predictive feature
+pub_rec_bankruptcies,float64,1398,0.0618,Candidate predictive feature
+tax_liens,float64,138,0.0061,Candidate predictive feature
+tot_hi_cred_lim,float64,70309,3.1101,Candidate predictive feature
+total_bal_ex_mort,float64,50063,2.2145,Candidate predictive feature
+total_bc_limit,float64,50063,2.2145,Candidate predictive feature
+total_il_high_credit_limit,float64,70309,3.1101,Candidate predictive feature
+revol_bal_joint,float64,2152681,95.2218,Candidate predictive feature
+sec_app_fico_range_low,float64,2152680,95.2218,Candidate predictive feature
+sec_app_fico_range_high,float64,2152680,95.2218,Candidate predictive feature
+sec_app_earliest_cr_line,float64,2152680,95.2218,Time
+sec_app_inq_last_6mths,float64,2152680,95.2218,Candidate predictive feature
+sec_app_mort_acc,float64,2152680,95.2218,Candidate predictive feature
+sec_app_open_acc,float64,2152680,95.2218,Candidate predictive feature
+sec_app_revol_util,float64,2154517,95.303,Candidate predictive feature
+sec_app_open_act_il,float64,2152680,95.2218,Candidate predictive feature
+sec_app_num_rev_accts,float64,2152680,95.2218,Candidate predictive feature
+sec_app_chargeoff_within_12_mths,float64,2152680,95.2218,Candidate predictive feature
+sec_app_collections_12_mths_ex_med,float64,2152680,95.2218,Potential post-origination / leakage
+sec_app_mths_since_last_major_derog,float64,2224759,98.4101,Candidate predictive feature
+hardship_flag,str,33,0.0015,Potential post-origination / leakage
+hardship_type,str,2249784,99.5171,Potential post-origination / leakage
+hardship_reason,str,2249784,99.5171,Potential post-origination / leakage
+hardship_status,str,2249784,99.5171,Potential post-origination / leakage
+deferral_term,float64,2249784,99.5171,Candidate predictive feature
+hardship_amount,float64,2249784,99.5171,Potential post-origination / leakage
+hardship_start_date,str,2249784,99.5171,Potential post-origination / leakage
+hardship_end_date,str,2249784,99.5171,Potential post-origination / leakage
+payment_plan_start_date,str,2249784,99.5171,Potential post-origination / leakage
+hardship_length,float64,2249784,99.5171,Potential post-origination / leakage
+hardship_dpd,float64,2249784,99.5171,Potential post-origination / leakage
+hardship_loan_status,str,2249784,99.5171,Potential post-origination / leakage
+orig_projected_additional_accrued_interest,float64,2252050,99.6173,Candidate predictive feature
+hardship_payoff_balance_amount,float64,2249784,99.5171,Potential post-origination / leakage
+hardship_last_payment_amount,float64,2249784,99.5171,Potential post-origination / leakage
+disbursement_method,str,33,0.0015,Candidate predictive feature
+debt_settlement_flag,str,33,0.0015,Potential post-origination / leakage
+debt_settlement_flag_date,str,2226455,98.4852,Potential post-origination / leakage
+settlement_status,str,2226455,98.4852,Potential post-origination / leakage
+settlement_date,str,2226455,98.4852,Potential post-origination / leakage
+settlement_amount,float64,2226455,98.4852,Potential post-origination / leakage
+settlement_percentage,float64,2226455,98.4852,Potential post-origination / leakage
+settlement_term,float64,2226455,98.4852,Potential post-origination / leakage

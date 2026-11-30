@@ -1,0 +1,20 @@
+{
+  "rows": 300000,
+  "positive_class_count": 60537,
+  "positive_class_rate": 0.20179,
+  "train_rows": 210000,
+  "validation_rows": 45000,
+  "test_rows": 45000,
+  "train_period": [
+    "2015-03-01 00:00:00",
+    "2015-10-01 00:00:00"
+  ],
+  "validation_period": [
+    "2015-10-01 00:00:00",
+    "2015-11-01 00:00:00"
+  ],
+  "test_period": [
+    "2015-11-01 00:00:00",
+    "2015-12-01 00:00:00"
+  ]
+}

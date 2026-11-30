@@ -1,0 +1,74 @@
+{
+  "training_rows": 210000,
+  "validation_rows": 45000,
+  "test_rows": 45000,
+  "positive_class_rate": 0.2013095238095238,
+  "validation_results": {
+    "logistic_regression": {
+      "accuracy": 0.6847777777777778,
+      "precision": 0.3406395975565936,
+      "recall": 0.6417691526571139,
+      "specificity": 0.6953261200431691,
+      "f1": 0.4450530104456007,
+      "roc_auc": 0.7333410919071561,
+      "pr_auc": 0.4017402169742773,
+      "training_seconds": 16.405
+    },
+    "decision_tree": {
+      "accuracy": 0.6747333333333333,
+      "precision": 0.3285425822544245,
+      "recall": 0.6241678889766444,
+      "specificity": 0.6871350693195339,
+      "f1": 0.430489086027781,
+      "roc_auc": 0.712787558607958,
+      "pr_auc": 0.37567955705107603,
+      "training_seconds": 34.811
+    },
+    "random_forest": {
+      "accuracy": 0.6821777777777778,
+      "precision": 0.33807680857398037,
+      "recall": 0.6406408665237504,
+      "specificity": 0.6923651658964496,
+      "f1": 0.4425910047548523,
+      "roc_auc": 0.7307263886269108,
+      "pr_auc": 0.39704801653740696,
+      "training_seconds": 74.139
+    },
+    "gradient_boosting": {
+      "accuracy": 0.8077333333333333,
+      "precision": 0.5605973578403216,
+      "recall": 0.11012072661626988,
+      "specificity": 0.9788305614743892,
+      "f1": 0.1840814786872878,
+      "roc_auc": 0.7342324370158392,
+      "pr_auc": 0.40308800770915065,
+      "training_seconds": 216.898
+    },
+    "xgboost": {
+      "accuracy": 0.6952888888888888,
+      "precision": 0.349773839767024,
+      "recall": 0.6369175222836512,
+      "specificity": 0.7096051138722086,
+      "f1": 0.4515638748900088,
+      "roc_auc": 0.7379095751334391,
+      "pr_auc": 0.4081763444556472,
+      "training_seconds": 12.301
+    }
+  },
+  "selected_model": "xgboost",
+  "test_metrics": {
+    "accuracy": 0.7042222222222222,
+    "precision": 0.37519943838151765,
+    "recall": 0.6254920736248537,
+    "specificity": 0.7250077245021207,
+    "f1": 0.4690441997766076,
+    "roc_auc": 0.7444125025459575,
+    "pr_auc": 0.44037127243519847
+  },
+  "dataset_version": "accepted-loans-terminal-outcomes",
+  "dataset_rows": 300000,
+  "dataset_fingerprint": "6763954fdc4ba75f535adb3f47effb44d7dde3d5f0946413768f3ec67828b288",
+  "selected_model_version": "1.0.0",
+  "selected_model_training_seconds": 12.301,
+  "total_training_seconds": 354.554
+}
